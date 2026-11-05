@@ -27,6 +27,7 @@ Activities within CosmicAI span both research and education. We organize these a
 ### Working Group 3: Explainable Universe
 - [Scalable Inference Using Cloud Serverless Computing](https://github.com/UVA-MLSys/AI-for-Astronomy)
 - [Density-Informed Pseudo-Counts for Calibrated Evidential Deep Learning (DIP-EDL)](https://github.com/NevenaGligic/DIP-EDL)
+- [Robust-by-Design Distributional Learning from Contaminated Samples](https://github.com/NevenaGligic/CC-MMD)
 
 ### Working Group 4: Accelerated Universe
 - [KIDApy](https://github.com/NSF-Simons-CosmicAI-Institute/KIDApy)
