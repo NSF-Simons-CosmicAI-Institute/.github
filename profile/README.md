@@ -22,17 +22,17 @@ Sample repositories:
 The Observable Universe working group is currently establishing a "data-to-discovery" pipeline for radio astronomy, specifically designed to address the challenges posed by high-dimensional, low signal-to-noise datasets. Modern radio telescopes generate massive volumes of raw telescope data that must undergo an elaborate and computationally intensive process of calibration and reduction, including removing interference, correcting for atmospheric effects, and varying antenna gains, before it becomes science-ready. As next-generation facilities like the ngVLA and the ALMA WSU come online, our goal is to support astronomical data processing by transitioning from largely manual supervision to foundational AI automation.
 
 Sample repositories:
-- [Bandpass Amplitude Anomaly Classifier](https://github.com/cixue/bandpass-classifier)
-- [RegressionScanStats](https://github.com/BeardyMan37/RegressionScanStats)
-- [Self-Organizing UMAP](https://github.com/jt-ut/soumap)
+- [Bandpass Amplitude Anomaly Classifier](https://github.com/NSF-Simons-CosmicAI-Institute/bandpass-classifier)
+- [RegressionScanStats](https://github.com/NSF-Simons-CosmicAI-Institute/RegressionScanStats)
+- [Self-Organizing UMAP](https://github.com/NSF-Simons-CosmicAI-Institute/soumap)
 
 ## Working Group 3: Explainable Universe
 The Explainable Universe working group focuses on linking physical theories of cosmic structure formation with interpretable machine learning methods to enable robust, explainable inference from complex astronomical data. This effort is organized around two complementary thrusts: (1) the generation of large, systematically varied suites of cosmological simulations to probe the nature of Dark Matter and cosmic structure formation, and (2) the development of explainable AI methods for scientific inference under realistic, imperfect data conditions.
 
 Sample repositories:
-- [Scalable Inference Using Cloud Serverless Computing](https://github.com/UVA-MLSys/AI-for-Astronomy)
-- [Density-Informed Pseudo-Counts for Calibrated Evidential Deep Learning (DIP-EDL)](https://github.com/NevenaGligic/DIP-EDL)
-- [Robust-by-Design Distributional Learning from Contaminated Samples](https://github.com/NevenaGligic/CC-MMD)
+- [Scalable Inference Using Cloud Serverless Computing](https://github.com/NSF-Simons-CosmicAI-Institute/AI-for-Astronomy)
+- [Density-Informed Pseudo-Counts for Calibrated Evidential Deep Learning (DIP-EDL)](https://github.com/NSF-Simons-CosmicAI-Institute/DIP-EDL)
+- [Robust-by-Design Distributional Learning from Contaminated Samples](https://github.com/NSF-Simons-CosmicAI-Institute/CC-MMD)
 
 ## Working Group 4: Accelerated Universe
 The Accelerated Universe working group is addressing a central obstacle in astrophysical modeling: robustly and efficiently solving coupled systems of ordinary differential equations (ODEs) and partial differential equations (PDEs) that arise in multi-physics, multi-scale environments. Our team is developing stand-alone astrochemistry surrogates, algorithms for their robust coupling to modern hydrodynamic PDE solvers, and methods to propagate uncertainties from input parameters to quantities of interest.
@@ -40,7 +40,7 @@ The Accelerated Universe working group is addressing a central obstacle in astro
 Sample repositories:
 - [KIDApy](https://github.com/NSF-Simons-CosmicAI-Institute/KIDApy)
 - [Modular-Chemical-Networks](https://github.com/NSF-Simons-CosmicAI-Institute/Modular-Chemical-Networks)
-- [VESTA](https://github.com/wrudman/VESTA)
+- [VESTA](https://github.com/NSF-Simons-CosmicAI-Institute/VESTA)
 
 ## Education
 One of our core missions is to increase training opportunities for the Astronomy community in AI/ML methods. CosmicAI partners, including the National Radio Astronomy Observatory (NRAO), the Texas Advanced Computing Center (TACC), and the National Optical-Infrared Astronomy Research Laboratory (NOIRLab) are actively developing course curricula and teaching material for educational events, seminars, and programs. Current opportunities include a week-long undergraduate program on interdisciplinary AI-Astronomy research hosted by NRAO, a weeklong bootcamp series on machine learning fundamentals hosted by TACC, and a Graduate Certificate in AI and Machine Learning supported by the UT Austin Computer and Data Science Online program.
