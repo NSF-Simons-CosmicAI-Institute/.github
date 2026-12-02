@@ -6,7 +6,7 @@
 ## Welcome to CosmicAI!
 We are a research institute developing artificial intelligence to address outstanding questions in cosmology and astronomy. Our members include researchers and scientists from academia, government, nonprofit and industry, all with the shared goal of increasing the accessibility of astronomy data and understanding.
 
-The CosmicAI GitHub organization collects code, software projects, and educational resources developed as part of the institute's research activities. The GitHub organization is complemented by the institute's [HuggingFace](https://huggingface.co/CosmicAI-Institute) page, which host large-scale data products and machine learning models. A detailed description of the institute's goals, scope of work, and research output can be found on our official website: https://www.cosmicai.org/.
+The CosmicAI GitHub organization collects code, software projects, and educational resources developed as part of the institute's research activities. The GitHub organization is complemented by the institute's [HuggingFace](https://huggingface.co/CosmicAI-Institute) page, which hosts large-scale data products and machine learning models. A detailed description of the institute's goals, scope of work, and research output can be found on our official website: https://www.cosmicai.org/.
 
 Activities within CosmicAI span both research and education. We organize these activities into four working groups: Explorable Universe, Observable Universe, Explainable Universe, and Accelerated Universe. The outline below provides a roadmap for the organization's work, with a short description of each working group's area of focus. Entires in the repositries tab are tagged and searchable based on their parent working group.
 
