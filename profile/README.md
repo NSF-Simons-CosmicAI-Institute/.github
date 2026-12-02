@@ -1,3 +1,9 @@
+<!-- Banner image goes here -->
+<p align="center">
+  <img src="banner+cosmicAI.png" alt="CosmicAI banner" />
+</p>
+
+
 # NSF-Simons CosmicAI Institute
 Welcome to the CosmicAI GitHub Organization! We are a research institute developing artificial intelligence to address outstanding questions in cosmology and astronomy. Our members include researchers and scientists from academia, government, nonprofits and industry, all with the shared goal of increasing the accessibility of astronomy data and understanding. Our work is funded through the U.S. National Science Foundation and the Simons Foundation.
 
