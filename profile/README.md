@@ -4,7 +4,7 @@
 </p>
 
 ## Welcome to CosmicAI!
-We are a research institute developing artificial intelligence to address outstanding questions in cosmology and astronomy. Our members include researchers and scientists from academia, government, nonprofit and industry, all with the shared goal of increasing the accessibility of astronomy data and understanding.
+CosmicAI is a research institute developing artificial intelligence to address outstanding questions in cosmology and astronomy. Our members include researchers and scientists from academia, government, nonprofit and industry, all with the shared goal of increasing the accessibility of astronomy data and understanding.
 
 The CosmicAI GitHub organization collects code, software projects, and educational resources developed as part of the institute's research activities. The GitHub organization is complemented by the institute's [HuggingFace](https://huggingface.co/CosmicAI-Institute) page, which hosts large-scale data products and machine learning models. A detailed description of the institute's goals, scope of work, and research output can be found on our official website: https://www.cosmicai.org/.
 
